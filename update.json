@@ -1,13 +1,12 @@
 {
-  "version": "1.2.9",
-  "versionCode": 12114,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.9/Knotup-v1.2.9.apk",
+  "version": "1.2.10",
+  "versionCode": 12115,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.10/KnotUp-v1.2.10.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.9",
+  "title": "KnotUp 1.2.10",
   "description": [
-    "Refresh the Notes and Journal Record Audio sheet with supplied KnotUp waveform artwork and a responsive blue glass design.",
-    "Use the same recorder in Notes quick capture, the Notes editor, and the Journal editor.",
-    "Show a live microphone amplitude waveform with timer, pause and resume controls, delete confirmation, and stop-to-attach behavior.",
-    "Add High Quality and Noise Reduction settings using the existing recorder configuration."
+    "Redesign Savings Goals with clearer progress, targets, and contribution history.",
+    "Integrate savings goal allocations with existing income and expense records.",
+    "Add reminder scheduling for savings goals."
   ]
 }
