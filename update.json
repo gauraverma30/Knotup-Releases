@@ -1,12 +1,13 @@
 {
-  "version": "1.2.10",
-  "versionCode": 12115,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.10/KnotUp-v1.2.10.apk",
+  "version": "1.2.11",
+  "versionCode": 12116,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.11/KnotUp-v1.2.11.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.10",
+  "title": "KnotUp 1.2.11",
   "description": [
-    "Redesign Savings Goals with clearer progress, targets, and contribution history.",
-    "Integrate savings goal allocations with existing income and expense records.",
-    "Add reminder scheduling for savings goals."
+    "Prevent malformed saved Finance data from blocking the dashboard and improve loading resilience.",
+    "Match receipt bank names and masked account suffixes more reliably.",
+    "Restore the Journal mood emoji set in glossy badges and improve 3D feature-icon contrast.",
+    "Fix localization-related build errors and verify Finance, Journal, Notes, Tasks, assistant, and storage flows."
   ]
 }
