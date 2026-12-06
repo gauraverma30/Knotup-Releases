@@ -1,12 +1,13 @@
 {
-  "version": "1.2.15",
-  "versionCode": 12120,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.15/KnotUp-v1.2.15.apk",
+  "version": "1.2.16",
+  "versionCode": 12121,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.16/KnotUp-v1.2.16.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.15",
+  "title": "KnotUp 1.2.16",
   "description": [
     "Added a pure black dark theme with graphite surfaces and KnotUp Blue accents.",
     "Improved dashboard, finance, Notes, To-Do, Journal, Profile and Settings dark styling.",
-    "Refined savings goal forms, calendar access and add/withdraw sheets."
+    "Refined savings goal forms, calendar access and add/withdraw sheets.",
+    "Added an in-app update prompt at startup."
   ]
 }
