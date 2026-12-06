@@ -1,13 +1,13 @@
 {
-  "version": "1.2.16",
-  "versionCode": 12121,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.16/KnotUp-v1.2.16.apk",
+  "version": "1.2.17",
+  "versionCode": 12122,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.17/KnotUp-v1.2.17.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.16",
+  "title": "KnotUp 1.2.17",
   "description": [
-    "Added a pure black dark theme with graphite surfaces and KnotUp Blue accents.",
-    "Improved dashboard, finance, Notes, To-Do, Journal, Profile and Settings dark styling.",
-    "Refined savings goal forms, calendar access and add/withdraw sheets.",
-    "Added an in-app update prompt at startup."
+    "Added the wallet overview with combined balance, recent activity, and balance privacy controls.",
+    "Added My Cards with five provided card designs and per-account transaction history.",
+    "Added manual bank account creation, editing, balance management, duplicate checks, and removal confirmation.",
+    "Secure bank connection requires a supported provider and is not yet enabled."
   ]
 }
