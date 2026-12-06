@@ -1,13 +1,12 @@
 {
-  "version": "1.2.14",
-  "versionCode": 12119,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.14/KnotUp-v1.2.14.apk",
+  "version": "1.2.15",
+  "versionCode": 12120,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.15/KnotUp-v1.2.15.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.14",
+  "title": "KnotUp 1.2.15",
   "description": [
-    "Replace platform journal mood emojis with crisp app-drawn mood artwork.",
-    "Schedule varied Journal, Notes, Finance, and task prompts at randomized times, with notification sounds.",
-    "Check for new releases periodically in the background and notify without interrupting app startup.",
-    "Refresh the redesigned Savings Goals screen and retain its timeline, icon picker, and reminder controls."
+    "Added a pure black dark theme with graphite surfaces and KnotUp Blue accents.",
+    "Improved dashboard, finance, Notes, To-Do, Journal, Profile and Settings dark styling.",
+    "Refined savings goal forms, calendar access and add/withdraw sheets."
   ]
 }
