@@ -1,13 +1,13 @@
 {
-  "version": "1.2.17",
-  "versionCode": 12122,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.17/KnotUp-v1.2.17.apk",
+  "version": "1.2.18",
+  "versionCode": 12123,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.18/KnotUp-v1.2.18.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.17",
+  "title": "KnotUp 1.2.18",
   "description": [
-    "Added the wallet overview with combined balance, recent activity, and balance privacy controls.",
-    "Added My Cards with five provided card designs and per-account transaction history.",
-    "Added manual bank account creation, editing, balance management, duplicate checks, and removal confirmation.",
-    "Secure bank connection requires a supported provider and is not yet enabled."
+    "Refined the purple wallet with layered, selectable bank cards and account-specific transaction history.",
+    "Added secure manual bank account details with encrypted account number and IFSC storage.",
+    "Added wallet deposit and withdrawal entries, balance privacy controls, and duplicate account checks.",
+    "Improved dark theme surfaces and added double-back-to-exit behavior on the dashboard."
   ]
 }
