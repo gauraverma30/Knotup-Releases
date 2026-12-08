@@ -1,10 +1,11 @@
 {
-  "version": "1.2.18",
-  "versionCode": 12123,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.18/KnotUp-v1.2.18.apk",
+  "version": "1.2.19",
+  "versionCode": 12124,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.19/KnotUp-v1.2.19.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.18",
+  "title": "KnotUp 1.2.19",
   "description": [
+    "Replaced the wallet hero with the supplied transparent wallet artwork.",
     "Refined the purple wallet with layered, selectable bank cards and account-specific transaction history.",
     "Added secure manual bank account details with encrypted account number and IFSC storage.",
     "Added wallet deposit and withdrawal entries, balance privacy controls, and duplicate account checks.",
