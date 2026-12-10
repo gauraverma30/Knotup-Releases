@@ -1,13 +1,14 @@
 {
-  "version": "1.2.20",
-  "versionCode": 12125,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.20/KnotUp-v1.2.20.apk",
+  "version": "1.2.21",
+  "versionCode": 12126,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.21/KnotUp-v1.2.21.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.20",
+  "title": "KnotUp 1.2.21 — Bug Fix",
   "description": [
-    "Refined wallet and bank card artwork, typography and dark-mode glow.",
-    "Fixed card-stack transparency and overscroll; validated swipes with 1–10 accounts.",
-    "Compact expandable transaction sheet with Deposit/Withdrawal controls and keyboard-safe Save Entry.",
-    "Account selection is available in Add Balance; Card Details entries stay linked to that account."
+    "Restored Opening Balance beside the required last four account digits.",
+    "Improved account-type selection and compact transaction forms.",
+    "Removed date/time controls; transactions record the save time automatically.",
+    "Added card-swipe and Deposit/Withdrawal haptics.",
+    "Changed card details to black text."
   ]
 }
