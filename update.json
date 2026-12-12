@@ -1,12 +1,12 @@
 {
-  "version": "1.2.22",
-  "versionCode": 12127,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.22/KnotUp-v1.2.22.apk",
+  "version": "1.2.23",
+  "versionCode": 12128,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.23/KnotUp-v1.2.23.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.22 — Budget & Investments",
+  "title": "KnotUp 1.2.23 — Notes Workspace",
   "description": [
-    "New monthly Budget screen with category limits, filters and quick expense logging.",
-    "New Investments portfolio with allocation, holding details and manual valuation updates.",
-    "Onboarding stays light and the Thought Card keeps its original appearance in both themes."
+    "A refreshed Notes workspace with search, tag filters, and a pinned and favourites spotlight.",
+    "Switch between the new and classic Notes layouts in Notes settings.",
+    "A new empty Notes screen helps you create your first note."
   ]
 }
