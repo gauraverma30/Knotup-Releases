@@ -1,14 +1,12 @@
 {
-  "version": "1.2.21",
-  "versionCode": 12126,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.21/KnotUp-v1.2.21.apk",
+  "version": "1.2.22",
+  "versionCode": 12127,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.22/KnotUp-v1.2.22.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.21 — Bug Fix",
+  "title": "KnotUp 1.2.22 — Budget & Investments",
   "description": [
-    "Restored Opening Balance beside the required last four account digits.",
-    "Improved account-type selection and compact transaction forms.",
-    "Removed date/time controls; transactions record the save time automatically.",
-    "Added card-swipe and Deposit/Withdrawal haptics.",
-    "Changed card details to black text."
+    "New monthly Budget screen with category limits, filters and quick expense logging.",
+    "New Investments portfolio with allocation, holding details and manual valuation updates.",
+    "Onboarding stays light and the Thought Card keeps its original appearance in both themes."
   ]
 }
