@@ -1,13 +1,13 @@
 {
-  "version": "1.2.25",
-  "versionCode": 12130,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.25/KnotUp-v1.2.25.apk",
+  "version": "1.2.26",
+  "versionCode": 12131,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.1/KnotUp-v1.2.1.1.1.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.25 — Notes Workspace Refinement",
+  "title": "KnotUp 1.2.1.1.1 — Notes fixes",
   "description": [
-    "Notes cards now show checklist previews, sketches and colored Reminder, Voice, PDF and Image labels.",
-    "Open attached images full-screen and use direct colors, pin, star and auto-save in the editor.",
-    "The drawing studio now has lasso, five illustrated tools, ink colors and sizes, paper grids and PNG export.",
-    "Notes Settings now has premium inline controls and working editor, canvas and retention options."
+    "Notes now save and close reliably, with a retry option if saving fails.",
+    "Numbered lists continue automatically and notes without titles are named Untitled Note.",
+    "Pinned and favourite sections, card badges, checklists and the drawing studio have been refined.",
+    "Links open when tapped, and dark-mode Notes controls and Settings spacing are improved."
   ]
 }
