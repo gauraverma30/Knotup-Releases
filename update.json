@@ -1,13 +1,13 @@
 {
-  "version": "1.2.24",
-  "versionCode": 12129,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.24/KnotUp-v1.2.24.apk",
+  "version": "1.2.25",
+  "versionCode": 12130,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.25/KnotUp-v1.2.25.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.24 — Notes Creation & Settings",
+  "title": "KnotUp 1.2.25 — Notes Workspace Refinement",
   "description": [
-    "Create checklists, voice notes, drawings and images in the updated Notes editor.",
-    "Note cards now show media labels, previews and checklist progress.",
-    "Notes Settings controls layout, previews, editor and drawing options; the workspace switch remains available.",
-    "Blue search header restored and duplicate word count removed."
+    "Notes cards now show checklist previews, sketches and colored Reminder, Voice, PDF and Image labels.",
+    "Open attached images full-screen and use direct colors, pin, star and auto-save in the editor.",
+    "The drawing studio now has lasso, five illustrated tools, ink colors and sizes, paper grids and PNG export.",
+    "Notes Settings now has premium inline controls and working editor, canvas and retention options."
   ]
 }
