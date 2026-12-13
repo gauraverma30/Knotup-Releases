@@ -1,13 +1,12 @@
 {
-  "version": "1.2.26",
-  "versionCode": 12131,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.1/KnotUp-v1.2.1.1.1.apk",
+  "version": "1.2.27",
+  "versionCode": 12132,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.2/KnotUp-v1.2.1.1.2.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.1 — Notes fixes",
+  "title": "KnotUp 1.2.1.1.2 — Notes polish and optional Mitra AI",
   "description": [
-    "Notes now save and close reliably, with a retry option if saving fails.",
-    "Numbered lists continue automatically and notes without titles are named Untitled Note.",
-    "Pinned and favourite sections, card badges, checklists and the drawing studio have been refined.",
-    "Links open when tapped, and dark-mode Notes controls and Settings spacing are improved."
+    "Notes now have a full blue-gradient header and more readable controls.",
+    "Pinned and favourite notes use less empty space, and dates and media labels fit inside full-preview cards.",
+    "Mitra offers an optional on-device open-source AI model with a verified download; local record search remains available."
   ]
 }
