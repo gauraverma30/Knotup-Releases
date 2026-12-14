@@ -1,12 +1,13 @@
 {
-  "version": "1.2.27",
-  "versionCode": 12132,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.2/KnotUp-v1.2.1.1.2.apk",
+  "version": "1.2.1.1.3",
+  "versionCode": 12133,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.3/KnotUp-v1.2.1.1.3.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.2 — Notes polish and optional Mitra AI",
+  "title": "KnotUp 1.2.1.1.3 — Notes, To-Do and Mitra fixes",
   "description": [
-    "Notes now have a full blue-gradient header and more readable controls.",
-    "Pinned and favourite notes use less empty space, and dates and media labels fit inside full-preview cards.",
-    "Mitra offers an optional on-device open-source AI model with a verified download; local record search remains available."
+    "Notes' blue gradient now reaches the status bar, and numbered lines continue automatically when you press Enter.",
+    "Mitra can explain KnotUp and help with common Notes and To-Do questions, even without the optional local model.",
+    "New To-Do settings control task defaults, snooze, week start, voice parsing, subtasks and completed task display.",
+    "Notes Archive and Trash have improved search, selection and recovery controls; Recent Activity opens on the relevant module."
   ]
 }
