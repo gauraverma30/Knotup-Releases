@@ -1,13 +1,13 @@
 {
-  "version": "1.2.1.1.3",
-  "versionCode": 12133,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.3/KnotUp-v1.2.1.1.3.apk",
+  "version": "1.2.1.1.4",
+  "versionCode": 12134,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.4/KnotUp-v1.2.1.1.4.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.3 — Notes, To-Do and Mitra fixes",
+  "title": "KnotUp 1.2.1.1.4 — Notes, To-Do and language update",
   "description": [
-    "Notes' blue gradient now reaches the status bar, and numbered lines continue automatically when you press Enter.",
-    "Mitra can explain KnotUp and help with common Notes and To-Do questions, even without the optional local model.",
-    "New To-Do settings control task defaults, snooze, week start, voice parsing, subtasks and completed task display.",
-    "Notes Archive and Trash have improved search, selection and recovery controls; Recent Activity opens on the relevant module."
+    "Notes save on Done and warn before discarding edited content.",
+    "Notes card dates, attachments, header spacing and pinned/favourite View All are refined.",
+    "To-Do settings, dark-mode labels and shared app typography are improved.",
+    "Spanish, French and German UI catalogs are available. Some older screens still show English."
   ]
 }
