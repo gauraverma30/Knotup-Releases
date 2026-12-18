@@ -1,12 +1,13 @@
 {
-  "version": "1.2.1.1.5",
-  "versionCode": 12135,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.5/KnotUp-v1.2.1.1.5.apk",
+  "version": "1.2.1.1.6",
+  "versionCode": 12136,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.6/KnotUp-v1.2.1.1.6.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.5 — Widgets, daily inspiration and dark mode",
+  "title": "KnotUp 1.2.1.1.6 — Dark mode, privacy and widgets",
   "description": [
-    "Long press your Android home screen and choose Widgets, then KnotUp. Try Quick access, Today or Daily thought.",
-    "Get around two prompts at random times each day, including overnight. Manage Daily inspiration in notification settings.",
-    "Dark mode has clearer text and distinct surfaces. All five tabs share bold headings, aligned menus and Plus Jakarta Sans."
+    "Lighter slate surfaces and clearer text across KnotUp. Back now returns to Dashboard from other tabs.",
+    "Notes keep attachment labels on the right. Tapping outside an update no longer interrupts the download.",
+    "Explore file sizes, filter backups and search unlocked Private Space. Changing app lock settings requires verification.",
+    "Try the new Android home screen designs. Tap the refresh arrow on Daily thought to cycle through prompts."
   ]
 }
