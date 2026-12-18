@@ -1,13 +1,12 @@
 {
-  "version": "1.2.1.1.4",
-  "versionCode": 12134,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.4/KnotUp-v1.2.1.1.4.apk",
+  "version": "1.2.1.1.5",
+  "versionCode": 12135,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.5/KnotUp-v1.2.1.1.5.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.4 — Notes, To-Do and language update",
+  "title": "KnotUp 1.2.1.1.5 — Widgets, daily inspiration and dark mode",
   "description": [
-    "Notes save on Done and warn before discarding edited content.",
-    "Notes card dates, attachments, header spacing and pinned/favourite View All are refined.",
-    "To-Do settings, dark-mode labels and shared app typography are improved.",
-    "Spanish, French and German UI catalogs are available. Some older screens still show English."
+    "Long press your Android home screen and choose Widgets, then KnotUp. Try Quick access, Today or Daily thought.",
+    "Get around two prompts at random times each day, including overnight. Manage Daily inspiration in notification settings.",
+    "Dark mode has clearer text and distinct surfaces. All five tabs share bold headings, aligned menus and Plus Jakarta Sans."
   ]
 }
