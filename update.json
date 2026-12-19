@@ -1,15 +1,15 @@
 {
-  "version": "1.2.1.1.8",
-  "versionCode": 12138,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.8/KnotUp-v1.2.1.1.8.apk",
+  "version": "1.2.1.1.9",
+  "versionCode": 12139,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.9/KnotUp-v1.2.1.1.9.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.8 — Finance, dark mode and security",
+  "title": "KnotUp 1.2.1.1.9 — Finance fixes and dark mode",
   "description": [
-    "Explore a charcoal theme with clearer text, blue accents and updated Dashboard shortcuts.",
-    "Track savings and goals together. Tap a goal to review its history, deposit money or withdraw funds.",
-    "Track monthly payments, record installments and set renewal reminders in Finance.",
-    "Import a payment screenshot to record clear transactions automatically. Review uncertain details before saving.",
-    "Use the system biometric prompt, find password recovery options and expand the security log when needed.",
-    "Review backup history on demand and access your recovery key separately. Google Drive connection handling has been updated."
+    "Hide balances, amounts and percentages across Finance home. Tap a breakdown segment to focus on one category for three seconds.",
+    "Keep attached receipts in app storage. Choose a payment method before saving and retry failed saves without retyping the entry.",
+    "Long-press a goal for reminders, pause, archive, edit or delete. Selected icons now survive reopening the app.",
+    "Find 18 bank logos in the picker and see the nickname field in the more compact account form.",
+    "Blue gradients return to Notes, To-Do, Journal and Finance with brighter action icons and animated add buttons.",
+    "Recognize common purchases by their icons. Open Bills & EMI and Recurring Transactions directly from the Finance menu."
   ]
 }
