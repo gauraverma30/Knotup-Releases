@@ -1,15 +1,15 @@
 {
-  "version": "1.2.1.1.7",
-  "versionCode": 12137,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.7/KnotUp-v1.2.1.1.7.apk",
+  "version": "1.2.1.1.8",
+  "versionCode": 12138,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.8/KnotUp-v1.2.1.1.8.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.7 — Journal, streaks and widgets",
+  "title": "KnotUp 1.2.1.1.8 — Finance, dark mode and security",
   "description": [
-    "Choose from five 3D moods, set a daily reminder, lock your journal or export entries as PDF or JSON.",
-    "Restore individual entries or all of Trash. Deleted entries stay in Trash for 30 days unless you empty it sooner.",
-    "Track your task streak on the Dashboard. Completed tasks stay visible through the day you finish them, then move to Past Tasks.",
-    "Try five updated Android widgets and the refreshed Notes workspace.",
-    "Explore the updated Security and Backup & Sync screens. Edit Profile now lets you permanently delete your KnotUp account after verification.",
-    "The KnotUp logo now has clean edges on the startup screen."
+    "Explore a charcoal theme with clearer text, blue accents and updated Dashboard shortcuts.",
+    "Track savings and goals together. Tap a goal to review its history, deposit money or withdraw funds.",
+    "Track monthly payments, record installments and set renewal reminders in Finance.",
+    "Import a payment screenshot to record clear transactions automatically. Review uncertain details before saving.",
+    "Use the system biometric prompt, find password recovery options and expand the security log when needed.",
+    "Review backup history on demand and access your recovery key separately. Google Drive connection handling has been updated."
   ]
 }
