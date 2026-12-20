@@ -1,15 +1,16 @@
 {
-  "version": "1.2.1.1.9",
-  "versionCode": 12139,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.9/KnotUp-v1.2.1.1.9.apk",
+  "version": "1.2.1.1.10",
+  "versionCode": 12140,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.10/KnotUp-v1.2.1.1.10.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.9 — Finance fixes and dark mode",
+  "title": "KnotUp 1.2.1.1.10 — Mitra, Finance and Private Space",
   "description": [
-    "Hide balances, amounts and percentages across Finance home. Tap a breakdown segment to focus on one category for three seconds.",
-    "Keep attached receipts in app storage. Choose a payment method before saving and retry failed saves without retyping the entry.",
-    "Long-press a goal for reminders, pause, archive, edit or delete. Selected icons now survive reopening the app.",
-    "Find 18 bank logos in the picker and see the nickname field in the more compact account form.",
-    "Blue gradients return to Notes, To-Do, Journal and Finance with brighter action icons and animated add buttons.",
-    "Recognize common purchases by their icons. Open Bills & EMI and Recurring Transactions directly from the Finance menu."
+    "Ask in English or Hinglish about backups, receipts, bills and goals. Check tasks for today or tomorrow and compare recorded income and expenses.",
+    "Pay Next records one installment immediately. Recognize services by name-based icons and choose renewal dates with the KnotUp calendar.",
+    "Tap or drag across spending trends to inspect values. Long-press the income and expense graphs on Finance home for daily totals.",
+    "Use a compact bank form, clearer goal filters and blue Add Money and Edit buttons. Scanned receipts are retained when you save.",
+    "Browse private items by date or file size, rename items and hide recent previews. Preview the new Premium plans.",
+    "Connect Google Drive in Backup & Sync to sync encrypted backups.",
+    "Brighter editor hints, calendar selections and action icons make everyday controls easier to see."
   ]
 }
