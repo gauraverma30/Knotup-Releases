@@ -1,14 +1,14 @@
 {
-  "version": "1.2.1.1.11",
-  "versionCode": 12141,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.11/KnotUp-v1.2.1.1.11.apk",
+  "version": "1.2.1.1.12",
+  "versionCode": 12142,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.12/KnotUp-v1.2.1.1.12.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.11 — SMS import and Mitra Support",
+  "title": "KnotUp 1.2.1.1.12 — Private Space and free Pro preview",
   "description": [
-    "In Finance, choose Import from SMS to scan matching INR bank alerts on your Android device. Review names, credits and debits before saving selected entries.",
-    "Skip common OTP and failed payment messages. Repeat scans check transaction references and previously imported messages for duplicates.",
-    "Raise a ticket in Help & Support for step-by-step guidance in English or Hinglish. Resume tickets on this device or share a report with the team.",
-    "Enter a subject and send your report with attachments from your signed-in Google account. Gmail send permission is required.",
-    "Quick Actions have their colourful 3D icons back, and Notes uses a white plus button in both themes."
+    "Explore the new vault dashboard, write private notes, capture photos and import files. Recent previews stay hidden until you reveal them.",
+    "Tap Monthly or Yearly in KnotUp Premium for temporary Pro access on this device during development. No payment or automatic renewal.",
+    "Choose from 15 Notes and 15 Journal backgrounds. Each entry keeps its wallpaper and matching text colours in editing and reading mode.",
+    "Choose from five new Android icons in Settings. Notifications use the white KnotUp mark.",
+    "Premium and What’s New now share a blue design with dedicated full screens."
   ]
 }
