@@ -1,15 +1,15 @@
 {
-  "version": "1.2.1.1.14",
-  "versionCode": 12144,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.14/KnotUp-v1.2.1.1.14.apk",
+  "version": "1.2.1.1.15",
+  "versionCode": 12145,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.15/KnotUp-v1.2.1.1.15.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.14 — Live voice typing, Mitra and Finance",
+  "title": "KnotUp 1.2.1.1.15 — Personal dashboards, Money Planner and Mitra",
   "description": [
-    "Pro users can dictate notes, tasks and journal entries in English, Hindi or Hinglish. Words appear as you speak.",
-    "Watch replies appear word by word. With Pro, tap the pencil beside Mitra’s name to change the name and photo.",
-    "View your all-time Finance balance or choose a date range when scanning bank SMS.",
-    "Deleted transactions disappear from Activity. Reset Finance clears local records, receipts, scans and charts and stops automatic SMS imports.",
-    "Note cards now show your wallpaper. Free notes and journal entries allow 300 words each. Pro removes the limit.",
-    "Try the matching blue add buttons, shared date picker and swipe-down Premium and What’s New sheets."
+    "Hold a dashboard card to customize the layout. Change tab order and haptics under Settings.",
+    "Money Planner adds card dues, a financial calendar, refund tracking, merchant rules, rollover, spending estimates and monthly net worth.",
+    "Review supported PDF and XLSX statement rows or opt in to payment notification detection on Android.",
+    "Ask Mitra for a weekly report or preview multiple expenses in one message. Start a Hey Mitra listening session from its voice menu.",
+    "Try the habit planner, note history, writing tools, journal mood calendar and personalization options.",
+    "Classic icon previews and Premium prompts now have a consistent look."
   ]
 }
