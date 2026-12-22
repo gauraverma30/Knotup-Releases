@@ -1,14 +1,13 @@
 {
-  "version": "1.2.1.1.12",
-  "versionCode": 12142,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.12/KnotUp-v1.2.1.1.12.apk",
+  "version": "1.2.1.1.13",
+  "versionCode": 12143,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.13/KnotUp-v1.2.1.1.13.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.12 — Private Space and free Pro preview",
+  "title": "KnotUp 1.2.1.1.13 — SMS history, private reading and Mitra",
   "description": [
-    "Explore the new vault dashboard, write private notes, capture photos and import files. Recent previews stay hidden until you reveal them.",
-    "Tap Monthly or Yearly in KnotUp Premium for temporary Pro access on this device during development. No payment or automatic renewal.",
-    "Choose from 15 Notes and 15 Journal backgrounds. Each entry keeps its wallpaper and matching text colours in editing and reading mode.",
-    "Choose from five new Android icons in Settings. Notifications use the white KnotUp mark.",
-    "Premium and What’s New now share a blue design with dedicated full screens."
+    "Opt in to import new bank alerts while KnotUp is open. Review previous imports, match accounts and manage SMS access.",
+    "Read notes and journals in separate vault collections with adjustable text and full-height wallpapers.",
+    "Try a calculation, ask for help in Hinglish or raise a complaint from the new chat screen.",
+    "Explore the refreshed menus, app icon gallery and white task progress bar. Turn off the free preview in Go Premium."
   ]
 }
