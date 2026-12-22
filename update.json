@@ -1,13 +1,15 @@
 {
-  "version": "1.2.1.1.13",
-  "versionCode": 12143,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.13/KnotUp-v1.2.1.1.13.apk",
+  "version": "1.2.1.1.14",
+  "versionCode": 12144,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.14/KnotUp-v1.2.1.1.14.apk",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.13 — SMS history, private reading and Mitra",
+  "title": "KnotUp 1.2.1.1.14 — Live voice typing, Mitra and Finance",
   "description": [
-    "Opt in to import new bank alerts while KnotUp is open. Review previous imports, match accounts and manage SMS access.",
-    "Read notes and journals in separate vault collections with adjustable text and full-height wallpapers.",
-    "Try a calculation, ask for help in Hinglish or raise a complaint from the new chat screen.",
-    "Explore the refreshed menus, app icon gallery and white task progress bar. Turn off the free preview in Go Premium."
+    "Pro users can dictate notes, tasks and journal entries in English, Hindi or Hinglish. Words appear as you speak.",
+    "Watch replies appear word by word. With Pro, tap the pencil beside Mitra’s name to change the name and photo.",
+    "View your all-time Finance balance or choose a date range when scanning bank SMS.",
+    "Deleted transactions disappear from Activity. Reset Finance clears local records, receipts, scans and charts and stops automatic SMS imports.",
+    "Note cards now show your wallpaper. Free notes and journal entries allow 300 words each. Pro removes the limit.",
+    "Try the matching blue add buttons, shared date picker and swipe-down Premium and What’s New sheets."
   ]
 }
