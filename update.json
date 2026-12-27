@@ -1,16 +1,16 @@
 {
-  "version": "1.2.1.1.16",
-  "versionCode": 12146,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.16/KnotUp-v1.2.1.1.16.apk",
-  "sha256": "d49bfe964082a29c15df447d38d4e4288bd3659de65b5db27d7bf00170ad36d6",
+  "version": "1.2.1.1.17",
+  "versionCode": 12147,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.17/KnotUp-v1.2.1.1.17.apk",
+  "sha256": "e2e980b6e361195ebbe3b9db8d05771515b771624de68eb29b0f18484d06a35b",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.16 - Reminders, PDF export and smoother controls",
+  "title": "KnotUp 1.2.1.1.17 - PDF preview, private search and spending insights",
   "description": [
-    "Repair scheduled Android reminders and send a test from Settings > Notifications.",
-    "Export longer notes across PDF pages and keep wide records readable.",
-    "Open Premium and What's New at full height and drag down to dismiss them.",
-    "Try softer button animations, expanding searches, anchored menus and progress during file operations.",
-    "Find refreshed recent notes and an improved Import Document button. Layout & Feedback, Daily Briefing, Writing Tools and the dashboard and voice shortcuts have been removed from their menus.",
-    "Review the updated About and privacy pages. Future APK updates are checked against their published SHA-256 hash."
+    "Preview a PDF before sharing. Choose A4 or Letter and switch between portrait and landscape.",
+    "Search waits for a pause in typing. Locked and private notes stay out of global search and general exports.",
+    "Compare spending over matching days and see purchases over three times last month’s category median.",
+    "Ask Mitra about yesterday or last month with Finance access enabled.",
+    "Review backup status and permissions in Security & Privacy. Overlapping Drive sync requests share one operation.",
+    "Enjoy lighter image previews, loading placeholders, animated dashboard totals and smoother taps."
   ]
 }
