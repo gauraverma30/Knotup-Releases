@@ -1,15 +1,16 @@
 {
-  "version": "1.2.1.1.15",
-  "versionCode": 12145,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.15/KnotUp-v1.2.1.1.15.apk",
+  "version": "1.2.1.1.16",
+  "versionCode": 12146,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.16/KnotUp-v1.2.1.1.16.apk",
+  "sha256": "d49bfe964082a29c15df447d38d4e4288bd3659de65b5db27d7bf00170ad36d6",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.15 — Personal dashboards, Money Planner and Mitra",
+  "title": "KnotUp 1.2.1.1.16 - Reminders, PDF export and smoother controls",
   "description": [
-    "Hold a dashboard card to customize the layout. Change tab order and haptics under Settings.",
-    "Money Planner adds card dues, a financial calendar, refund tracking, merchant rules, rollover, spending estimates and monthly net worth.",
-    "Review supported PDF and XLSX statement rows or opt in to payment notification detection on Android.",
-    "Ask Mitra for a weekly report or preview multiple expenses in one message. Start a Hey Mitra listening session from its voice menu.",
-    "Try the habit planner, note history, writing tools, journal mood calendar and personalization options.",
-    "Classic icon previews and Premium prompts now have a consistent look."
+    "Repair scheduled Android reminders and send a test from Settings > Notifications.",
+    "Export longer notes across PDF pages and keep wide records readable.",
+    "Open Premium and What's New at full height and drag down to dismiss them.",
+    "Try softer button animations, expanding searches, anchored menus and progress during file operations.",
+    "Find refreshed recent notes and an improved Import Document button. Layout & Feedback, Daily Briefing, Writing Tools and the dashboard and voice shortcuts have been removed from their menus.",
+    "Review the updated About and privacy pages. Future APK updates are checked against their published SHA-256 hash."
   ]
 }
