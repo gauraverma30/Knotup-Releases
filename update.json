@@ -1,16 +1,17 @@
 {
-  "version": "1.2.1.1.17",
-  "versionCode": 12147,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.17/KnotUp-v1.2.1.1.17.apk",
-  "sha256": "e2e980b6e361195ebbe3b9db8d05771515b771624de68eb29b0f18484d06a35b",
+  "version": "1.2.1.1.18",
+  "versionCode": 12148,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.18/KnotUp-v1.2.1.1.18.apk",
+  "sha256": "b0708c7b2f5e13fd4c6b06a99c6f270b65eed3f65aa935e99cbc7df166669d56",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.17 - PDF preview, private search and spending insights",
+  "title": "KnotUp 1.2.1.1.18 - Weekly totals, dashboard privacy and Hindi PDFs",
   "description": [
-    "Preview a PDF before sharing. Choose A4 or Letter and switch between portrait and landscape.",
-    "Search waits for a pause in typing. Locked and private notes stay out of global search and general exports.",
-    "Compare spending over matching days and see purchases over three times last month’s category median.",
-    "Ask Mitra about yesterday or last month with Finance access enabled.",
-    "Review backup status and permissions in Security & Privacy. Overlapping Drive sync requests share one operation.",
-    "Enjoy lighter image previews, loading placeholders, animated dashboard totals and smoother taps."
+    "See a month-end estimate after seven days with purchases on three or more days.",
+    "Extract recipient names below Paid to and read amounts like INR 10,000 and 10k in receipt scans.",
+    "Ask about income or spending this week or last week with Finance access enabled.",
+    "Hide your balance from Overview with one tap.",
+    "Export Hindi note text and records with on-device text shaping.",
+    "New backups include Private Space only when encryption is enabled.",
+    "Smaller wallpapers and background Word and PowerPoint processing."
   ]
 }
