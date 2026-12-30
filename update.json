@@ -1,14 +1,13 @@
 {
-  "version": "1.2.1.1.20",
-  "versionCode": 12150,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.20/KnotUp-v1.2.1.1.20.apk",
-  "sha256": "e954fd605d19d14fc03e408eb5f47c22a9a6b9c2ec6f0c50cfc2df5a101879b9",
+  "version": "1.2.1.1.21",
+  "versionCode": 12151,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.21/KnotUp-v1.2.1.1.21.apk",
+  "sha256": "01e40c464c2294dd231b00c325fe1f70af6d72ffc449c93f736e3e6de76ee566",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.20 - KnotUp on the web",
+  "title": "KnotUp 1.2.1.1.21 - Connected devices",
   "description": [
-    "Open knotup.pages.dev and sign in with Google or a QR code approved on your phone.",
-    "Choose Notes, Tasks, Journal or Finance in Backup & Sync → Web dashboard. Edits and deletions sync both ways while the app is active.",
-    "Private entries, attachments and linked transactions are excluded from web sync.",
-    "Use offline Mitra and review receipt details before saving."
+    "Open Settings → Scan QR code to sign in at knotup.pages.dev.",
+    "Choose sections once in Web sync for automatic updates on launch and resume.",
+    "Review recent activity and sign out other sessions in Security & Privacy → Logged-in devices."
   ]
 }
