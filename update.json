@@ -1,17 +1,14 @@
 {
-  "version": "1.2.1.1.18",
-  "versionCode": 12148,
-  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.18/KnotUp-v1.2.1.1.18.apk",
-  "sha256": "b0708c7b2f5e13fd4c6b06a99c6f270b65eed3f65aa935e99cbc7df166669d56",
+  "version": "1.2.1.1.20",
+  "versionCode": 12150,
+  "downloadUrl": "https://github.com/gauraverma30/Knotup-Releases/releases/download/v1.2.1.1.20/KnotUp-v1.2.1.1.20.apk",
+  "sha256": "e954fd605d19d14fc03e408eb5f47c22a9a6b9c2ec6f0c50cfc2df5a101879b9",
   "mandatory": false,
-  "title": "KnotUp 1.2.1.1.18 - Weekly totals, dashboard privacy and Hindi PDFs",
+  "title": "KnotUp 1.2.1.1.20 - KnotUp on the web",
   "description": [
-    "See a month-end estimate after seven days with purchases on three or more days.",
-    "Extract recipient names below Paid to and read amounts like INR 10,000 and 10k in receipt scans.",
-    "Ask about income or spending this week or last week with Finance access enabled.",
-    "Hide your balance from Overview with one tap.",
-    "Export Hindi note text and records with on-device text shaping.",
-    "New backups include Private Space only when encryption is enabled.",
-    "Smaller wallpapers and background Word and PowerPoint processing."
+    "Open knotup.pages.dev and sign in with Google or a QR code approved on your phone.",
+    "Choose Notes, Tasks, Journal or Finance in Backup & Sync → Web dashboard. Edits and deletions sync both ways while the app is active.",
+    "Private entries, attachments and linked transactions are excluded from web sync.",
+    "Use offline Mitra and review receipt details before saving."
   ]
 }
